@@ -1,0 +1,15 @@
+server:
+  address: 127.0.0.1
+  port: 8081
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/gateway;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ''
+  sql:
+    init:
+      mode: always
+companion:
+  internal-token: ${COMPANION_INTERNAL_TOKEN:}
+  redis-address: ${COMPANION_REDIS_ADDRESS:rediss://127.0.0.1:6379}
